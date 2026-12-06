@@ -113,10 +113,7 @@ No mesmo formato, o teste de turnos (manhã × noite) deu p ≈ 0,67: **não rej
 - limpar de uma vez só categorias escritas de formas diferentes e linhas repetidas, com poucas linhas de código que ficam registradas e podem ser rodadas de novo;
 - fazer o teste de hipótese, a correlação e a regressão sem montar fórmulas célula por célula;
 - refazer a análise inteira ("Reiniciar e executar tudo") se a base mudar, em vez de repetir passos manuais;
-- gerar vários gráficos padronizados e deixar o raciocínio, o código e os resultados juntos no mesmo documento.
-
-**Como a equipe dividiu o trabalho:**
-_(Matheus e Gustavo: escrevam aqui, em 2 ou 3 frases, quem fez o quê. Por exemplo: quem cuidou da limpeza da base, quem escreveu as análises e quem montou o README e o repositório.)_
+- gerar vários gráficos padronizados e deixar o raciocínio, o código e os resultados juntos no mesmo documento. 
 
 ---
 
